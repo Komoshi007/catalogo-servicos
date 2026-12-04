@@ -31,9 +31,9 @@ Não há instalação nem build.
 
 ## Como funciona
 
-- Os serviços ficam no array `produtos` em `script.js`. Cada item tem `nome`, `preco` e `imagem`.
-- `criarCard(produto)` monta um card com `<article>`, imagem, título, preço e botão.
-- `mostrarProdutos()` insere os cards na `div` de listagem.
+- Os serviços ficam no array `servicos` em `script.js`. Cada item tem `nome`, `preco` e `imagem`.
+- `criarCard(servico)` monta um card com `<article>`, imagem, título, preço e botão.
+- `mostrarServicos()` insere os cards na `div` de listagem.
 - O preço é formatado em reais (`pt-BR`, BRL) com `toLocaleString`.
 - O botão "Ver detalhes" exibe um `alert` com o nome do serviço.
 
@@ -48,7 +48,7 @@ Não há instalação nem build.
 ## Como adicionar um serviço
 
 1. Coloque a imagem em `imagens/`.
-2. Adicione um objeto ao array `produtos` em `script.js`:
+2. Adicione um objeto ao array `servicos` em `script.js`:
    ```js
    { nome: "Novo serviço", preco: 100, imagem: "imagens/novo.jpg" }
    ```

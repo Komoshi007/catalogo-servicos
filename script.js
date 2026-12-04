@@ -1,36 +1,36 @@
-const produtos = [
+const servicos = [
     {
-        nome: "Notebook",
-        preco: 3500,
-        imagem: "imagens/notebook.jpg"
+        nome: "Formatação de Computador",
+        preco: 300,
+        imagem: "imagens/formatar.jpg"
     },
     {
-        nome: "Mouse",
-        preco: 120,
-        imagem: "imagens/mouse.jpg"
+        nome: "Desinfecção de Vírus",
+        preco: 450,
+        imagem: "imagens/antivirus.jpg"
     },
     {
-        nome: "Teclado",
-        preco: 250,
-        imagem: "imagens/teclado.jpg"
+        nome: "Assistência completa e consultoria (Mês)",
+        preco: 1250,
+        imagem: "imagens/consultoria.jpg"
     }
 ];
 
-// Cria um card reutilizável para cada produto
-function criarCard(produto) {
+// Cria um card reutilizável para cada serviço
+function criarCard(servico) {
     const card = document.createElement("article");
     card.className = "card";
 
     const imagem = document.createElement("img");
-    imagem.src = produto.imagem;
-    imagem.alt = produto.nome;
+    imagem.src = servico.imagem;
+    imagem.alt = servico.nome;
 
     const nome = document.createElement("h3");
-    nome.textContent = produto.nome;
+    nome.textContent = servico.nome;
 
     const preco = document.createElement("p");
     preco.className = "preco";
-    preco.textContent = produto.preco.toLocaleString(
+    preco.textContent = servico.preco.toLocaleString(
         "pt-BR",
         { style: "currency", currency: "BRL" }
     );
@@ -40,7 +40,7 @@ function criarCard(produto) {
     botao.textContent = "Ver detalhes";
 
     botao.addEventListener("click", function () {
-        alert("Produto: " + produto.nome);
+        alert("Serviço: " + servico.nome);
     });
 
     card.append(imagem, nome, preco, botao);
@@ -48,15 +48,15 @@ function criarCard(produto) {
 }
 
 // Exibe cada card no catálogo
-function mostrarProdutos() {
+function mostrarServicos() {
     const lista = document.getElementById(
-        "lista-produtos"
+        "lista-servicos"
     );
 
-    produtos.forEach(function (produto) {
-        const card = criarCard(produto);
+    servicos.forEach(function (servico) {
+        const card = criarCard(servico);
         lista.appendChild(card);
     });
 }
 
-mostrarProdutos();
+mostrarServicos();
