@@ -1,4 +1,4 @@
-# Catálogo de Serviços
+﻿# Catálogo de Serviços
 
 Página web estática que exibe um catálogo de serviços de informática em cards, com imagem, nome, preço e botão de detalhes.
 
@@ -11,7 +11,7 @@ Página web estática que exibe um catálogo de serviços de informática em car
 ## Estrutura
 
 ```
-catalogo-produtos/
+catalogo-servicos/
 ├── index.html      # Estrutura da página
 ├── style.css       # Estilos e layout
 ├── script.js       # Dados dos serviços e criação dos cards
@@ -25,7 +25,7 @@ Não há instalação nem build.
 
 1. Clone o repositório:
    ```bash
-   git clone https://github.com/Komoshi007/catalogo-produtos.git
+   git clone https://github.com/Komoshi007/catalogo-servicos.git
    ```
 2. Abra o `index.html` no navegador (duplo clique ou extensão Live Server do VS Code).
 
